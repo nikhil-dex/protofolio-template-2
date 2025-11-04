@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User's Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(to right, #eef2ff, #f8fafc);
+        color: #1f2937;
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-md z-50">
+      <div class="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
+        <a href="#home" class="text-2xl font-semibold text-indigo-600 hover:text-indigo-800 transition">User</a>
+        <div class="space-x-6 hidden md:flex">
+          <a href="#about" class="hover:text-indigo-500">About</a>
+          <a href="#projects" class="hover:text-indigo-500">Projects</a>
+          <a href="#contact" class="hover:text-indigo-500">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-16 text-center">
+      <div class="max-w-4xl mx-auto px-4">
+        <img src="photo.jpg" alt="User" class="w-40 h-40 mx-auto rounded-full border-4 border-indigo-500 shadow-lg" />
+        <h1 class="mt-6 text-3xl font-bold text-gray-800">User</h1>
+        <p class="text-indigo-600 italic mt-1">Student</p>
+        <p class="text-sm text-gray-500">he</p>
+        <p class="mt-4 text-gray-700 leading-relaxed max-w-2xl mx-auto bg-white/60 p-4 rounded-lg shadow-sm">
+          i am a web developer  Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo at quis quidem exercitationem repellendus modi error ducimus deserunt autem. Id corrupti rem laboriosam, quidem, eveniet aspernatur debitis autem consequuntur nemo non corporis error!
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-16 bg-indigo-50">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-2xl font-semibold text-indigo-600 mb-6">Skills</h2>
+        <ul class="flex flex-wrap justify-center gap-3">
+          <li class="bg-white px-4 py-2 rounded-full shadow text-gray-700 font-medium">nextjs</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-2xl font-semibold text-indigo-600 text-center mb-8">Projects</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+             <div class="project">
+            
+              <h4>AiChatBot</h4>
+              <a href="https://basic-chatbot-gemini.vercel.app/" target="_blank">View Project →</a>
+            </div>
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- Education + Achievements -->
+    <section class="py-16 bg-white/70">
+      <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold text-indigo-600 mb-3">College & Course</h3>
+          <p class="text-gray-700">MSIT Btech CSE</p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold text-indigo-600 mb-3">Achievements</h3>
+          <ul class="list-disc list-inside text-gray-700">
+            <li>never won in life</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Links -->
+    <section class="py-16 bg-indigo-50">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-2xl font-semibold text-indigo-600 mb-6">Connect With Me</h2>
+        <div class="flex justify-center space-x-6">
+          <a href="https://github.com" target="_blank" class="text-gray-700 hover:text-indigo-600 transition">
+            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54..."/>
+            </svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="text-gray-700 hover:text-indigo-600 transition">
+            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M0 1.146C0 .513.526 0..."/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 bg-white">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-2xl font-semibold text-indigo-600 mb-4">Contact Me</h2>
+        <p class="text-gray-700 mb-2">You can reach me at:</p>
+        <a href="mailto:info.noyau@gmail.com" class="text-indigo-600 font-medium text-lg hover:underline">info.noyau@gmail.com</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 bg-indigo-600 text-white text-center">
+      <p>© 2025 User's Portfolio | Built with <span class="font-semibold">ProtoFolio</span></p>
+    </footer>
+  </body>
+</html>
